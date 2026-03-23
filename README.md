@@ -2,7 +2,7 @@
 
 ## Motivation
 This is just to play around with sound generation in Python. I wanted to test out different sound libraries and make a very primitive "keyboard piano", especially one that can play chords by pressing a single button.
-This is purely for educational purposes and fun, it is not e serious attempt to create a real product.
+This is purely for educational purposes and fun, it is not a serious attempt to create a real product.
 
 ## Requirements
 I used the following libraries:
@@ -18,4 +18,4 @@ This version is just a mockup version and there are many features which I plan t
 - adding custom key bindings. Currently the key bindings are fixed.
 - adding graphical UI
 - adding vibrato possibilities
-- adding effects like sawtooth,...
+- adding effects like sawtooth, ...
