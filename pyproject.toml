@@ -1,0 +1,12 @@
+[project]
+name = "easy-keyboard-piano"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.3",
+    "pynput>=1.8.1",
+    "sounddevice>=0.5.5",
+    "tones>=1.2.0",
+]
